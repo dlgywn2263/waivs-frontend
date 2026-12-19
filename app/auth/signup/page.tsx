@@ -133,7 +133,7 @@ export default function SignupPage() {
           <div className="relative z-10">
             <div className="flex items-center gap-3">
               <div className="grid h-11 w-11 place-items-center rounded-2xl bg-blue-600 text-lg font-black text-white shadow-lg shadow-blue-200">
-                V
+                W
               </div>
 
               <div>

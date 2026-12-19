@@ -3590,19 +3590,10 @@ function ProjectDashboardCard({
 
               <div className="rounded-2xl bg-slate-50 px-4 py-3 text-xs font-semibold leading-5 text-slate-500">
 
-                기존 프로젝트의
-
-                하위 프로젝트와 실제
-
-                작업 폴더를 복제합니다.
-
-                팀 프로젝트를 복제할
-
-                경우 기존 팀원은 새
-
-                프로젝트에 자동으로
-
-                포함되지 않습니다.
+                기존 프로젝트의 하위 프로젝트와 실제 작업 폴더,
+                일정·개발일지·설계·자료실 데이터를 함께 복제합니다.
+                팀 프로젝트는 참여 중인 팀원이 같은 권한으로 포함되며,
+                초대를 수락하지 않은 사용자는 포함되지 않습니다.
 
               </div>
 
