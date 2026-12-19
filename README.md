@@ -1,13 +1,12 @@
 <div align="center">
 
-<!-- IMG-00 | docs/images/logo/waivs-logo.png | WAIVS 로고 (로고 파일 준비 시 아래 제목 위에 삽입, width="120") -->
+<!-- IMG-00 | docs/images/logo/waivs-logo.png | WAIVS 로고: 준비되면 <img src="docs/images/logo/waivs-logo.png" width="120" alt="WAIVS" /> 로 교체 -->
 
 # WAIVS
 
-**개발 · 협업 · 프로젝트 관리 · AI 지원을 하나로 묶은 웹 기반 협업 개발 플랫폼**
+**AI 기반 웹 협업 개발 플랫폼**
 
-브라우저에서 코드를 작성·실행하고 팀원과 실시간으로 함께 편집하며,<br>
-일정 · 개발일지 · 설계 문서 · 최종보고서까지 한 프로젝트 안에서 관리합니다.
+개발부터 협업, 프로젝트 관리, 최종 산출물까지 하나의 환경에서.
 
 <br>
 
@@ -20,25 +19,15 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
-<img src="https://img.shields.io/badge/Monaco_Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/Yjs-F7DF1E?style=flat-square" />
-<br>
-<img src="https://img.shields.io/badge/Spring_Boot_3.3-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-<img src="https://img.shields.io/badge/WebSocket_·_STOMP-010101?style=flat-square" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonec2&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
 
 <br><br>
 
-<!-- IMG-01 | docs/images/main/hero.gif | 대표 화면: 팀 IDE에서 두 사용자가 같은 파일을 동시 편집 → 실행 결과 출력 (10~15초, width="100%") -->
+<!-- IMG-01 | docs/images/main/hero.png | 대표 화면: 서비스 전체 특징이 드러나는 실제 화면 (프로젝트 대시보드 권장). 준비되면 <img src="docs/images/main/hero.png" width="100%" alt="WAIVS 대표 화면" /> -->
 
 </div>
 
@@ -83,42 +72,55 @@
 
 ## 팀 구성 및 역할
 
-| 이름 | 역할 | 담당 |
-|---|---|---|
-| **강민호**<br>[@KangMinHo1](https://github.com/KangMinHo1) | Frontend · Backend · 배포 | 서비스 전체 기능 설계<br>· 코드 실행 엔진(실행·디버깅·웹 터미널, 템플릿·언어 확장 구조, 안전 실행, 샌드박스)<br>· IDE 에디터·파일 탐색기, 실시간 협업(동시 편집 서버, 핸드셰이크 인증), 팀 채팅, 음성 채팅, 접속 현황<br>· 설계 관리 v2(실시간 편집, ERD·화면 흐름, AI 설계 초안, 설계 닥터, 코드 생성)<br>· 코드맵, 인증(JWT), Git 연동, AI 코드 어시스트, 프로젝트 생성·초대, 게시판 백엔드 초기 구현<br>· AWS EC2 배포, Nginx + Let's Encrypt HTTPS, 실행용 Docker 이미지 |
-| **이효주**<br>[@dlgywn2263](https://github.com/dlgywn2263) | Frontend · Backend · UI/UX · 프론트엔드 배포 | 아래 상세 참고 |
-| (팀원 이름) | (역할) | (담당) |
-| (팀원 이름) | (역할) | (담당) |
-
-<details>
-<summary><b>이효주 담당 상세</b></summary>
-
-<br>
-
-**프론트엔드 · 백엔드 구현**
-- 프로젝트 관리(목록·설정·수정·복제·삭제·나가기), 대시보드
-- 일정 관리, 개발일지(일정 연동), 자료실
-- 마이페이지(활동 히트맵, GitHub 커밋 집계, 계정 설정), AI 최종보고서
-- API 테스터(프록시·저장·히스토리·자동 탐색) 및 SSRF 방어
-- DM 및 알림, 관리자 및 공지 관리
-
-**프론트엔드 구현**
-- AIVS 전체 프론트엔드 화면 구성(작업 폴더 페이지, 생성 모달, IDE 레이아웃·반응형, IDE 내부 개발일지 패널)
-- 커뮤니티 게시판 전체 UI
-- 로그인·회원가입 UI와 프론트엔드 인증 상태 관리·권한 분기
-- 랜딩페이지, 공통 헤더·내비게이션, 공통 디자인 시스템, 플랫폼 전체 UI/UX 리디자인
-- Vercel 프론트엔드 배포 및 환경 변수 구성
-
-**커뮤니티 백엔드 구현**
-- 댓글, 신고, 좋아요, 스크랩, 게시글 작성자에게 DM 보내기
-
-**기타**
-- 설계 관리 v1 백엔드·화면 연동 개발, 설계 관리 v2 UI 디자인
-- Next.js · React 프로젝트 템플릿(백엔드)
-- 초기 프론트엔드 프로젝트 구축, 팀원이 구현한 IDE 에디터 통합
-- 프론트엔드 GitHub 저장소·브랜치·PR 관리, 담당 기능 테스트 작성, 시연용 자동 입력 기능
-
-</details>
+<table>
+  <tr>
+    <td width="110" align="center" valign="top">
+      <a href="https://github.com/dlgywn2263"><img src="https://github.com/dlgywn2263.png?size=160" width="80" /></a>
+    </td>
+    <td valign="top">
+      <b>이효주</b> · <a href="https://github.com/dlgywn2263">@dlgywn2263</a><br>
+      <sub>Frontend · Backend · UI/UX · 프론트엔드 배포</sub><br><br>
+      <b>프로젝트 관리 · 협업</b> <sub>(FE·BE)</sub><br>
+      프로젝트 관리(목록·설정·수정·복제·삭제·나가기), 대시보드, 일정 관리, 개발일지(일정 연동), 자료실, DM 및 알림<br><br>
+      <b>AI · 개발 지원</b><br>
+      AI 최종보고서 <sub>(FE·BE)</sub>, API 테스터(프록시·저장·히스토리·자동 탐색) 및 SSRF 방어 <sub>(FE·BE)</sub>, Next.js · React 프로젝트 템플릿 <sub>(BE)</sub>,
+      AIVS 프론트엔드 화면(작업 폴더 페이지, 생성 모달, IDE 레이아웃·반응형, IDE 내부 개발일지 패널) <sub>(FE)</sub><br><br>
+      <b>서비스 · 사용자 관리</b><br>
+      마이페이지(활동 히트맵, GitHub 커밋 집계, 계정 설정) <sub>(FE·BE)</sub>, 관리자 및 공지 관리 <sub>(FE·BE)</sub>,
+      커뮤니티 게시판 전체 UI <sub>(FE)</sub> · 댓글 · 신고 · 좋아요 · 스크랩 · 게시글 작성자에게 DM 보내기 <sub>(BE)</sub>,
+      로그인·회원가입 UI와 프론트엔드 인증 상태 관리·권한 분기 <sub>(FE)</sub><br><br>
+      <b>프론트엔드 플랫폼 · 협업</b><br>
+      랜딩페이지, 공통 헤더·내비게이션, 공통 디자인 시스템, 플랫폼 전체 UI/UX 리디자인, 설계 관리 v2 UI 디자인,
+      설계 관리 v1 백엔드·화면 연동, 초기 프론트엔드 프로젝트 구축, 팀원이 구현한 IDE 에디터 통합,
+      프론트엔드 GitHub 저장소·브랜치·PR 관리, 담당 기능 테스트 작성, 시연용 자동 입력 기능, Vercel 프론트엔드 배포 및 환경 변수 구성
+    </td>
+  </tr>
+  <tr>
+    <td width="110" align="center" valign="top">
+      <a href="https://github.com/KangMinHo1"><img src="https://github.com/KangMinHo1.png?size=160" width="80" /></a>
+    </td>
+    <td valign="top">
+      <b>강민호</b> · <a href="https://github.com/KangMinHo1">@KangMinHo1</a><br>
+      <sub>Frontend · Backend · 배포</sub><br><br>
+      <b>개발 환경 · 실행 엔진</b><br>
+      코드 실행 엔진(실행·디버깅·웹 터미널, 템플릿·언어 확장 구조), 안전 실행, 샌드박스, 실행용 Docker 이미지<br><br>
+      <b>실시간 협업</b><br>
+      IDE 에디터·파일 탐색기, 동시 편집 서버·핸드셰이크 인증, 팀 채팅, 음성 채팅, 접속 현황<br><br>
+      <b>설계 · 개발 자동화</b><br>
+      설계 관리 v2(실시간 편집, ERD·화면 흐름, AI 설계 초안, 설계 닥터, 코드 생성), 코드맵, Git 연동, AI 코드 어시스트<br><br>
+      <b>기능 설계 · 인증 · 인프라</b><br>
+      서비스 전체 기능 설계, 인증(JWT), 프로젝트 생성·초대, 게시판 백엔드 초기 구현, AWS EC2 배포, Nginx + Let's Encrypt HTTPS
+    </td>
+  </tr>
+  <tr>
+    <td width="110" align="center" valign="top">-</td>
+    <td valign="top"><b>(팀원 이름)</b><br><sub>(역할)</sub><br><br>(담당)</td>
+  </tr>
+  <tr>
+    <td width="110" align="center" valign="top">-</td>
+    <td valign="top"><b>(팀원 이름)</b><br><sub>(역할)</sub><br><br>(담당)</td>
+  </tr>
+</table>
 
 <br>
 
@@ -129,7 +131,7 @@
 ### 개발 환경 · 실시간 협업 — AIVS (웹 IDE)
 
 <!-- IMG-02 | docs/images/features/ide-team.png | 팀 IDE 전체 화면 (탐색기 · 에디터 · 터미널 · AI/팀 채팅 패널) -->
-<!-- IMG-03 | docs/images/features/collab-edit.gif | 두 브라우저에서 같은 파일 동시 편집 + 안전 실행 상태바 -->
+<!-- IMG-03 | docs/images/features/collab-edit.gif | 실시간 협업 GIF: 두 브라우저에서 같은 파일 동시 편집 (10초 내외) -->
 
 - **8개 언어 실행 · 5개 언어 디버깅 · 웹 터미널** — 사용자 코드는 서버의 독립 Docker 컨테이너에서 실행
 - **실시간 동시 편집** — Yjs(CRDT) 기반, 팀원이 편집 중인 줄 표시
@@ -146,8 +148,10 @@
 
 ### 프로젝트 관리 · 진행 관리
 
+<!-- IMG-05 | docs/images/features/projects.png | 프로젝트 목록 (유형 필터 · 진행률 카드) -->
 <!-- IMG-06 | docs/images/features/dashboard.png | 프로젝트 대시보드 (진행률 · 오늘의 작업 · 최근 활동) -->
-<!-- IMG-07 | docs/images/features/schedule-views.gif | 일정 4가지 보기 전환 (리스트 → 보드 → 캘린더 → 간트) -->
+<!-- IMG-07 | docs/images/features/schedule-board.png | 일정 관리 보드 보기 (상태별 카드 · 담당자) -->
+<!-- IMG-08 | docs/images/features/devlog.png | 개발일지 목록 + 상세 패널 (연결 일정 표시) -->
 
 - **프로젝트** — 개인/팀 프로젝트 생성 · 팀원 초대, 설정 페이지에서 수정 · 복제 · 삭제 · 나가기
 - **대시보드** — 진행률, 오늘의 작업, 팀원, 이번 달 달력, 일정 · 일지 · 설계 · Git 커밋을 합친 최근 활동
